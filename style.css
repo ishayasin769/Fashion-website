@@ -1,0 +1,141 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.nav-header {
+    background: linear-gradient(135deg, rgb(222, 127, 175), rgb(193, 144, 194), rgba(255, 192, 203, 0.6));
+}
+
+.nav-logo {
+    font-size: 24px;
+    font-weight: bold;
+    background: linear-gradient(90deg, rgb(140, 161, 161), rgb(216, 214, 214), rgb(112, 110, 112));
+
+    background-clip: text;
+    -webkit-background-clip: text;
+
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+
+    font-family: 'Arial', sans-serif;
+}
+
+.nav-logo {
+    background-size: 200% auto;
+    animation: shine 3s linear infinite;
+}
+
+@keyframes shine {
+    0% {
+        background-position: 0% center;
+    }
+
+    100% {
+        background-position: 200% center;
+    }
+}
+
+
+.nav-items {
+    gap: 20px;
+    padding-left: 80px;
+    font-weight: 600;
+    font-size: 17px;
+    
+}
+.nav-link {
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+.nav-link:hover {
+    color: rgb(255, 192, 203);
+}
+.search{
+    display: flex;
+   align-items: center;
+    /* gap: 10px; */
+    margin-left: 50px;
+
+}
+.search input{
+    /* padding: 5px 10px; */
+    border: none;
+    border-radius: 4px;
+}
+.search button{
+    background-color: rgb(222, 127, 175);
+    border: none;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    /* padding-right: 10px; */
+}
+.search button:hover{
+    background-color: rgb(230, 173, 200);
+
+        
+}
+
+.login-btn {
+    display: flex;
+    gap: 10px;
+    margin-left: 20px;
+    padding: 0 10px;
+    
+}
+.login-btn .btn{
+    background-color:rgb(222, 127, 175);
+    border: none;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+    padding: 5px 20px;
+    border-radius: 4px;
+}
+.icon{
+    display: none;
+}
+
+/* Mobile view */
+@media screen and (max-width: 600px) {
+
+    /* Hide menu */
+    .nav-items {
+        display: none;
+        width: 100%;
+    }
+
+    /* Show icon */
+    .icon {
+        display: block;
+        float: right;
+        font-size: 25px;
+        cursor: pointer;
+    }
+}
+
+/* Responsive active state */
+@media screen and (max-width:600px) {
+
+    .nav-header.responsive .nav-items {
+        display: block;
+    }
+
+    .nav-header.responsive .nav-items li {
+        display: block;
+        text-align: left;
+        padding: 10px;
+    }
+
+    .nav-header.responsive .icon {
+        position: absolute;
+        right: 15px;
+        top: 10px;
+    }
+}
